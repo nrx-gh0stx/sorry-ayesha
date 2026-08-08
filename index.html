@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Ayesha</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         BACKGROUND
+    ========================== -->
+
+    <div class="background-stars"></div>
+    <div class="particles"></div>
+
+
+    <!-- =========================
+         PROGRESS
+    ========================== -->
+
+    <div class="progress">
+        <div id="progressBar"></div>
+    </div>
+
+    <div class="scene-counter">
+        <span id="sceneNumber">01</span> / 07
+    </div>
+
+
+    <!-- =========================
+         SCENE 1 — INTRO
+    ========================== -->
+
+    <section class="scene scene-1 active">
+
+        <div class="intro-content">
+
+            <div class="tiny-text">
+                THERE'S SOMETHING I NEED TO SAY
+            </div>
+
+            <h1>
+                Hey,<br>
+                <span>Ayesha.</span>
+            </h1>
+
+            <div class="line"></div>
+
+            <p>
+                Before you continue...
+                <br>
+                just give me a couple of minutes.
+            </p>
+
+            <button class="main-btn" onclick="nextScene()">
+                Begin <span>→</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SCENE 2 — ENVELOPE
+    ========================== -->
+
+    <section class="scene scene-2">
+
+        <div class="envelope-wrapper">
+
+            <div class="envelope-title">
+                A LETTER FOR YOU
+            </div>
+
+            <div class="envelope" id="envelope" onclick="openEnvelope()">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter-inside">
+                    <div>For Ayesha</div>
+                    <small>with sincerity</small>
+                </div>
+
+                <div class="envelope-front"></div>
+
+                <div class="flap"></div>
+
+            </div>
+
+            <p class="tap-text">
+                Tap the envelope to open it
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SCENE 3 — TYPEWRITER
+    ========================== -->
+
+    <section class="scene scene-3">
+
+        <div class="typing-container">
+
+            <div class="chapter">
+                02 — WHAT I WANT TO SAY
+            </div>
+
+            <div class="typing-line">
+                <span id="typingText"></span>
+                <span class="cursor">|</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SCENE 4 — RAIN
+    ========================== -->
+
+    <section class="scene scene-4">
+
+        <div class="rain"></div>
+
+        <div class="window-glow"></div>
+
+        <div class="rain-content">
+
+            <div class="chapter">
+                03 — NO EXCUSES
+            </div>
+
+            <h2>
+                I know I could<br>
+                have done better.
+            </h2>
+
+            <p>
+                I don't want to make excuses
+                for what happened.
+            </p>
+
+            <p>
+                I just want to acknowledge
+                that I'm sorry.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SCENE 5 — MEMORY CARDS
+    ========================== -->
+
+    <section class="scene scene-5">
+
+        <div class="memory-content">
+
+            <div class="chapter">
+                04 — A FEW THINGS
+            </div>
+
+            <h2>
+                Some things<br>
+                deserve to be said.
+            </h2>
+
+            <div class="cards">
+
+                <div class="memory-card card-1">
+                    <div class="card-number">01</div>
+                    <h3>I'm sorry.</h3>
+                    <p>
+                        For the things I should
+                        have handled differently.
+                    </p>
+                </div>
+
+                <div class="memory-card card-2">
+                    <div class="card-number">02</div>
+                    <h3>I understand.</h3>
+                    <p>
+                        Your feelings matter,
+                        and I respect them.
+                    </p>
+                </div>
+
+                <div class="memory-card card-3">
+                    <div class="card-number">03</div>
+                    <h3>Thank you.</h3>
+                    <p>
+                        For taking the time
+                        to read this.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SCENE 6 — LETTER
+    ========================== -->
+
+    <section class="scene scene-6">
+
+        <div class="paper">
+
+            <div class="paper-top">
+                <span>Dear Ayesha,</span>
+                <span>♡</span>
+            </div>
+
+            <div class="paper-text">
+
+                <p>
+                    I know that a simple apology can't
+                    change what already happened.
+                </p>
+
+                <p>
+                    But I still wanted to say it properly.
+                </p>
+
+                <p>
+                    I'm sorry for my mistakes, for the
+                    moments I could have handled better,
+                    and for anything I did that hurt you.
+                </p>
+
+                <p>
+                    I don't expect everything to instantly
+                    become okay. I just wanted you to know
+                    that I genuinely mean this apology.
+                </p>
+
+            </div>
+
+            <div class="signature">
+                — From someone who is genuinely sorry.
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SCENE 7 — FINAL
+    ========================== -->
+
+    <section class="scene scene-7">
+
+        <div class="final-particles"></div>
+
+        <div class="final-content">
+
+            <div class="final-heart">
+                ♡
+            </div>
+
+            <div class="final-small">
+                ONE LAST THING
+            </div>
+
+            <h1>
+                I'm Sorry,
+                <span>Ayesha.</span>
+            </h1>
+
+            <div class="final-line"></div>
+
+            <p>
+                No excuses.<br>
+                No complicated words.<br>
+                Just a genuine apology.
+            </p>
+
+            <div class="final-thanks">
+                Thank you for reading.
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTROLS
+    ========================== -->
+
+    <div class="controls">
+
+        <button id="backBtn" onclick="previousScene()">
+            ←
+        </button>
+
+        <button id="nextBtn" onclick="nextScene()">
+            Next →
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html> 
